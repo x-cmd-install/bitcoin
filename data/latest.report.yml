@@ -2,33 +2,33 @@ about:
   description: "Bitcoin Core integration/staging tree"
   license: MIT
   homepage: https://bitcoincore.org/en/download
-  head: 5c4e837
+  head: 0bc1e88
   archived: false
   latestVersion: "v30.5"
   latestRelease: "v30.5"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T17:33:03Z
+  collectedAt: 2026-12-02T23:19:22Z
 timeline:
   created: 2010-12-19
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 2026-11-20
   lastRelease: 2026-11-20
   lastPrerelease: 
 popularity:
-  star: 90792
-  watcher: 4062
-  fork: 39462
+  star: 90804
+  watcher: 4061
+  fork: 39459
   release: 74
-  contributor: 1098
-  pullRequest: 25923
-  issue: 9294
+  contributor: 1099
+  pullRequest: 25947
+  issue: 9325
 language:
-  C++: 15301324
-  Python: 4598786
+  C++: 15303949
+  Python: 4603825
   C: 3382243
-  CMake: 279217
+  CMake: 279077
   Shell: 218663
-  Makefile: 109922
+  Makefile: 110007
   Sage: 59880
   M4: 55751
   Rust: 46229
@@ -39,66 +39,66 @@ language:
   Nix: 6383
   Objective-C++: 5510
   Dockerfile: 5092
-totalBytes: 24160069
+totalBytes: 24167678
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 2
-    mergedPR: 79
-    openPR: 149
-    closedIssue: 16
-    openIssue: 25
-    commit: 196
+    mergedPR: 85
+    openPR: 157
+    closedIssue: 15
+    openIssue: 55
+    commit: 217
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 6
-    mergedPR: 200
-    openPR: 211
-    closedIssue: 42
-    openIssue: 45
-    commit: 517
+    mergedPR: 208
+    openPR: 224
+    closedIssue: 40
+    openIssue: 76
+    commit: 541
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 6
-    mergedPR: 329
-    openPR: 263
+    mergedPR: 334
+    openPR: 275
     closedIssue: 63
-    openIssue: 56
-    commit: 908
+    openIssue: 86
+    commit: 932
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 9
-    mergedPR: 671
-    openPR: 358
+    mergedPR: 678
+    openPR: 371
     closedIssue: 113
-    openIssue: 84
-    commit: 2050
+    openIssue: 115
+    commit: 2074
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 14
-    mergedPR: 1354
-    openPR: 420
+    mergedPR: 1361
+    openPR: 433
     closedIssue: 303
-    openIssue: 116
-    commit: 4137
+    openIssue: 147
+    commit: 4161
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 21
-    mergedPR: 2462
-    openPR: 449
-    closedIssue: 821
-    openIssue: 190
-    commit: 8361
+    mergedPR: 2465
+    openPR: 461
+    closedIssue: 816
+    openIssue: 221
+    commit: 8383
 total:
   release: 74
-  mergedPR: 17328
-  openPR: 481
+  mergedPR: 17337
+  openPR: 493
   closedIssue: 8937
-  openIssue: 357
-  commit: 51784
+  openIssue: 388
+  commit: 51809
 ---
 path: /home/runner/.x-repo/github.com/bitcoin/bitcoin
-collectedAt: 2026-12-01T17:33:52Z
+collectedAt: 2026-12-02T23:20:02Z
 loc:
   TypeScript:
     code: 286631
@@ -106,19 +106,19 @@ loc:
     blanks: 198
     files: 101
   Cpp:
-    code: 210449
-    comments: 30762
-    blanks: 32319
+    code: 210483
+    comments: 30772
+    blanks: 32323
     files: 864
   CHeader:
-    code: 77370
-    comments: 33018
+    code: 77373
+    comments: 33019
     blanks: 15679
     files: 677
   Python:
-    code: 72966
-    comments: 11055
-    blanks: 15412
+    code: 73066
+    comments: 11058
+    blanks: 15422
     files: 387
   Json:
     code: 39537
@@ -132,7 +132,7 @@ loc:
     files: 26
   CMake:
     code: 6399
-    comments: 815
+    comments: 812
     blanks: 801
     files: 88
   Sh:
@@ -141,7 +141,7 @@ loc:
     blanks: 500
     files: 62
   Makefile:
-    code: 1777
+    code: 1778
     comments: 178
     blanks: 319
     files: 43
@@ -227,19 +227,19 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 33504
-    blanks: 8953
-    files: 275
+    comments: 33521
+    blanks: 8955
+    files: 277
   Text:
     code: 0
     comments: 2690
     blanks: 5
     files: 6
 total:
-  code: 735509
-  comments: 117156
-  blanks: 77487
-  files: 2773
+  code: 735647
+  comments: 117184
+  blanks: 77503
+  files: 2775
 ---
 date: "2026-11-30"
 repo:
