@@ -14,14 +14,14 @@ x install bitcoin
 
 ## Code insight
 
-Total: **734,728** lines of code across **2137** files in the top 5 languages.
+Total: **734,768** lines of code across **2137** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | TypeScript | 286,631 | 0 | 198 | 101 |
-| Cpp | 210,483 | 30,772 | 32,323 | 864 |
+| Cpp | 210,506 | 30,775 | 32,324 | 864 |
 | CHeader | 77,373 | 33,019 | 15,679 | 677 |
-| Python | 73,066 | 11,058 | 15,422 | 387 |
+| Python | 73,083 | 11,059 | 15,421 | 387 |
 | Json | 39,537 | 0 | 352 | 108 |
 
 ## OpenSSF Scorecard
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v30.5` (2026-11-20)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 
 ## Popularity
 
-- **Stars**: 90,804 · **Forks**: 39,459 · **Open issues**: 9,325 · **Contributors**: 1,099
+- **Stars**: 90,847 · **Forks**: 39,469 · **Open issues**: 9,326 · **Contributors**: 1,100
 
 ## Totals (cumulative)
 
-- **Releases**: 74 · **Merged PRs**: 17337 · **Open PRs**: 493 · **Closed issues**: 8937 · **Open issues**: 388 · **Commits**: 51809
+- **Releases**: 74 · **Merged PRs**: 17346 · **Open PRs**: 490 · **Closed issues**: 8938 · **Open issues**: 388 · **Commits**: 51828
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 2 | 85 | 157 | 15 | 55 | 217 |
-| last60d | 2026-10-03 | 6 | 208 | 224 | 40 | 76 | 541 |
-| 90d | 2026-09-03 | 6 | 334 | 275 | 63 | 86 | 932 |
-| last180d | 2026-06-05 | 9 | 678 | 371 | 113 | 115 | 2074 |
-| 360d | 2025-12-07 | 14 | 1361 | 433 | 303 | 147 | 4161 |
-| last720d | 2024-12-12 | 21 | 2465 | 461 | 816 | 221 | 8383 |
+| 30d | 2026-11-04 | 2 | 81 | 150 | 16 | 52 | 235 |
+| last60d | 2026-10-05 | 6 | 210 | 218 | 44 | 76 | 560 |
+| 90d | 2026-09-05 | 6 | 336 | 270 | 66 | 86 | 951 |
+| last180d | 2026-06-07 | 9 | 682 | 368 | 116 | 115 | 2093 |
+| 360d | 2025-12-09 | 14 | 1366 | 431 | 302 | 147 | 4180 |
+| last720d | 2024-12-14 | 21 | 2465 | 458 | 813 | 220 | 8380 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for bitcoin lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:20:23Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:41:42Z._
