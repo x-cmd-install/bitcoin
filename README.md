@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 92,407 · **Forks**: 39,743 · **Open issues**: 9,350 · **Contributors**: 1,104
+- **Stars**: 92,424 · **Forks**: 39,743 · **Open issues**: 9,351 · **Contributors**: 1,103
 
 ## Totals (cumulative)
 
-- **Releases**: 74 · **Merged PRs**: 17398 · **Open PRs**: 484 · **Closed issues**: 8957 · **Open issues**: 393 · **Commits**: 52008
+- **Releases**: 74 · **Merged PRs**: 17398 · **Open PRs**: 490 · **Closed issues**: 8958 · **Open issues**: 393 · **Commits**: 52008
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 87 | 118 | 25 | 56 | 222 |
-| last60d | 2026-10-14 | 6 | 221 | 208 | 49 | 74 | 571 |
-| 90d | 2026-09-14 | 6 | 346 | 254 | 73 | 93 | 917 |
-| last180d | 2026-06-16 | 9 | 699 | 359 | 122 | 122 | 2091 |
-| 360d | 2025-12-18 | 14 | 1383 | 423 | 307 | 153 | 4252 |
-| last720d | 2024-12-23 | 21 | 2488 | 452 | 820 | 225 | 8496 |
+| 30d | 2026-11-14 | 2 | 80 | 125 | 24 | 55 | 222 |
+| last60d | 2026-10-15 | 6 | 215 | 211 | 47 | 73 | 571 |
+| 90d | 2026-09-15 | 6 | 342 | 260 | 73 | 93 | 917 |
+| last180d | 2026-06-17 | 9 | 693 | 366 | 123 | 122 | 2091 |
+| 360d | 2025-12-19 | 14 | 1379 | 429 | 304 | 152 | 4252 |
+| last720d | 2024-12-24 | 21 | 2486 | 458 | 818 | 225 | 8495 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for bitcoin lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:15:23Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:28:07Z._
