@@ -14,7 +14,7 @@ x install bitcoin
 
 ## Code insight
 
-Total: **736,516** lines of code across **2138** files in the top 5 languages.
+Total: **736,512** lines of code across **2138** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v30.5` (2026-11-20)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 
 ## Popularity
 
-- **Stars**: 92,485 · **Forks**: 39,651 · **Open issues**: 9,357 · **Contributors**: 1,103
+- **Stars**: 92,500 · **Forks**: 39,654 · **Open issues**: 9,362 · **Contributors**: 1,103
 
 ## Totals (cumulative)
 
-- **Releases**: 74 · **Merged PRs**: 17422 · **Open PRs**: 494 · **Closed issues**: 8959 · **Open issues**: 398 · **Commits**: 52082
+- **Releases**: 74 · **Merged PRs**: 17423 · **Open PRs**: 496 · **Closed issues**: 8962 · **Open issues**: 400 · **Commits**: 52086
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 82 | 121 | 24 | 59 | 271 |
-| last60d | 2026-10-20 | 6 | 221 | 210 | 46 | 75 | 626 |
-| 90d | 2026-09-20 | 6 | 337 | 264 | 72 | 95 | 973 |
-| last180d | 2026-06-22 | 9 | 703 | 365 | 123 | 126 | 2150 |
-| 360d | 2025-12-24 | 14 | 1393 | 433 | 302 | 157 | 4312 |
-| last720d | 2024-12-29 | 21 | 2508 | 462 | 816 | 230 | 8556 |
+| 30d | 2026-11-20 | 2 | 76 | 119 | 25 | 60 | 186 |
+| last60d | 2026-10-21 | 6 | 216 | 208 | 48 | 77 | 542 |
+| 90d | 2026-09-21 | 6 | 335 | 266 | 75 | 97 | 893 |
+| last180d | 2026-06-23 | 9 | 699 | 366 | 125 | 128 | 2072 |
+| 360d | 2025-12-25 | 14 | 1394 | 435 | 304 | 159 | 4265 |
+| last720d | 2024-12-30 | 21 | 2506 | 464 | 818 | 232 | 8560 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for bitcoin lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:00:03Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:49:19Z._
