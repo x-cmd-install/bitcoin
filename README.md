@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v30.5` (2026-11-20)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-23
 
 ## Popularity
 
-- **Stars**: 92,516 · **Forks**: 39,624 · **Open issues**: 9,364 · **Contributors**: 1,103
+- **Stars**: 92,521 · **Forks**: 39,624 · **Open issues**: 9,371 · **Contributors**: 1,103
 
 ## Totals (cumulative)
 
-- **Releases**: 74 · **Merged PRs**: 17431 · **Open PRs**: 493 · **Closed issues**: 8963 · **Open issues**: 401 · **Commits**: 52101
+- **Releases**: 74 · **Merged PRs**: 17433 · **Open PRs**: 495 · **Closed issues**: 8966 · **Open issues**: 405 · **Commits**: 52105
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 81 | 113 | 24 | 61 | 199 |
-| last60d | 2026-10-23 | 6 | 207 | 195 | 47 | 77 | 555 |
-| 90d | 2026-09-23 | 6 | 338 | 261 | 74 | 98 | 906 |
-| last180d | 2026-06-25 | 9 | 697 | 362 | 126 | 128 | 2085 |
-| 360d | 2025-12-27 | 14 | 1398 | 432 | 303 | 160 | 4278 |
-| last720d | 2025-01-01 | 21 | 2512 | 461 | 819 | 233 | 8560 |
+| 30d | 2026-11-23 | 0 | 80 | 112 | 27 | 64 | 203 |
+| last60d | 2026-10-24 | 6 | 206 | 196 | 49 | 81 | 559 |
+| 90d | 2026-09-24 | 6 | 335 | 261 | 77 | 101 | 910 |
+| last180d | 2026-06-26 | 9 | 696 | 363 | 128 | 132 | 2089 |
+| 360d | 2025-12-28 | 14 | 1397 | 434 | 305 | 164 | 4282 |
+| last720d | 2025-01-02 | 21 | 2509 | 463 | 820 | 237 | 8564 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for bitcoin lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:41:43Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:48:01Z._
