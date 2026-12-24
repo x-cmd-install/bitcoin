@@ -1,14 +1,38 @@
 - repo: aur
   srcname: bitcoin-bin
-  binname: bitcoin-tx-bin
-  visiblename: bitcoin-tx-bin
+  binname: bitcoin-cli-bin
+  visiblename: bitcoin-cli-bin
   version: "31.1"
   origversion: 31.1-1
   status: outdated
-  summary: A peer-to-peer network based digital currency - Transaction tool
+  summary: A peer-to-peer network based digital currency - RPC client
   maintainers:
     - dongcarl@aur
     - achow101@aur
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: bitcoin
+  visiblename: bitcoin
+  version: "31.0"
+  origversion: null
+  status: outdated
+  summary: Peer-to-peer electronic cash system
+  maintainers:
+    - pavol@rusnak.io
+    - roconnor@r6.ca
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: bitcoind
+  visiblename: bitcoind
+  version: "31.0"
+  origversion: null
+  status: outdated
+  summary: Peer-to-peer electronic cash system
+  maintainers:
+    - pavol@rusnak.io
+    - roconnor@r6.ca
   licenses:
     - MIT
 - repo: alpine_3_24
@@ -22,19 +46,6 @@
   summary: Decentralized P2P electronic cash system
   maintainers:
     - developer@it-offshore.co.uk
-  licenses:
-    - MIT
-- repo: kaos
-  subrepo: apps
-  srcname: bitcoin
-  binname: bitcoin
-  visiblename: bitcoin
-  version: "32.1"
-  origversion: 32.1-1
-  status: newest
-  summary: Bitcoin is a peer-to-peer network based digital currency
-  maintainers:
-    - demm@kaosx.us
   licenses:
     - MIT
 - repo: alpine_3_24
@@ -128,13 +139,130 @@
     - developer@it-offshore.co.uk
   licenses:
     - MIT
+- repo: aur
+  srcname: bitcoin-bin
+  binname: bitcoin-qt-bin
+  visiblename: bitcoin-qt-bin
+  version: "31.1"
+  origversion: 31.1-1
+  status: outdated
+  summary: A peer-to-peer network based digital currency - Qt
+  maintainers:
+    - dongcarl@aur
+    - achow101@aur
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: bitcoin
+  binname: bitcoin
+  visiblename: bitcoin
+  version: "30.5"
+  origversion: 30.5-r0
+  status: outdated
+  summary: Decentralized P2P electronic cash system
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: bitcoin
+  binname: bitcoin-bench
+  visiblename: bitcoin-bench
+  version: "30.5"
+  origversion: 30.5-r0
+  status: outdated
+  summary: Bitcoin Benchmarking Tools
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: bitcoin
+  binname: bitcoin-cli
+  visiblename: bitcoin-cli
+  version: "30.5"
+  origversion: 30.5-r0
+  status: outdated
+  summary: Bitcoin CLI
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: bitcoin
+  binname: bitcoin-doc
+  visiblename: bitcoin-doc
+  version: "30.5"
+  origversion: 30.5-r0
+  status: outdated
+  summary: Decentralized P2P electronic cash system (documentation)
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: bitcoin
+  binname: bitcoin-openrc
+  visiblename: bitcoin-openrc
+  version: "30.5"
+  origversion: 30.5-r0
+  status: outdated
+  summary: Decentralized P2P electronic cash system (OpenRC init scripts)
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: bitcoin
+  binname: bitcoin-qt
+  visiblename: bitcoin-qt
+  version: "30.5"
+  origversion: 30.5-r0
+  status: outdated
+  summary: Bitcoin with a Qt frontend & QR Code support
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: bitcoin
+  binname: bitcoin-tests
+  visiblename: bitcoin-tests
+  version: "30.5"
+  origversion: 30.5-r0
+  status: outdated
+  summary: Bitcoin & Bitcoin-QT Unit Tests
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: bitcoin
+  binname: bitcoin-tx
+  visiblename: bitcoin-tx
+  version: "30.5"
+  origversion: 30.5-r0
+  status: outdated
+  summary: Bitcoin TX (Transaction Tool)
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: community
   srcname: bitcoin
   binname: bitcoin
   visiblename: bitcoin
-  version: "30.2"
-  origversion: 30.2-r3
+  version: "30.5"
+  origversion: 30.5-r0
   status: outdated
   summary: Decentralized P2P electronic cash system
   maintainers:
@@ -146,12 +274,25 @@
   srcname: bitcoin
   binname: bitcoin-bench
   visiblename: bitcoin-bench
-  version: "30.2"
-  origversion: 30.2-r3
+  version: "30.5"
+  origversion: 30.5-r0
   status: outdated
   summary: Bitcoin Benchmarking Tools
   maintainers:
     - developer@it-offshore.co.uk
+  licenses:
+    - MIT
+- repo: aur
+  srcname: bitcoin-bin
+  binname: bitcoin-tx-bin
+  visiblename: bitcoin-tx-bin
+  version: "31.1"
+  origversion: 31.1-1
+  status: outdated
+  summary: A peer-to-peer network based digital currency - Transaction tool
+  maintainers:
+    - dongcarl@aur
+    - achow101@aur
   licenses:
     - MIT
 - repo: alpine_edge
@@ -159,8 +300,8 @@
   srcname: bitcoin
   binname: bitcoin-cli
   visiblename: bitcoin-cli
-  version: "30.2"
-  origversion: 30.2-r3
+  version: "30.5"
+  origversion: 30.5-r0
   status: outdated
   summary: Bitcoin CLI
   maintainers:
@@ -172,8 +313,8 @@
   srcname: bitcoin
   binname: bitcoin-doc
   visiblename: bitcoin-doc
-  version: "30.2"
-  origversion: 30.2-r3
+  version: "30.5"
+  origversion: 30.5-r0
   status: outdated
   summary: Decentralized P2P electronic cash system (documentation)
   maintainers:
@@ -185,8 +326,8 @@
   srcname: bitcoin
   binname: bitcoin-openrc
   visiblename: bitcoin-openrc
-  version: "30.2"
-  origversion: 30.2-r3
+  version: "30.5"
+  origversion: 30.5-r0
   status: outdated
   summary: Decentralized P2P electronic cash system (OpenRC init scripts)
   maintainers:
@@ -198,8 +339,8 @@
   srcname: bitcoin
   binname: bitcoin-qt
   visiblename: bitcoin-qt
-  version: "30.2"
-  origversion: 30.2-r3
+  version: "30.5"
+  origversion: 30.5-r0
   status: outdated
   summary: Bitcoin with a Qt frontend & QR Code support
   maintainers:
@@ -211,8 +352,8 @@
   srcname: bitcoin
   binname: bitcoin-tests
   visiblename: bitcoin-tests
-  version: "30.2"
-  origversion: 30.2-r3
+  version: "30.5"
+  origversion: 30.5-r0
   status: outdated
   summary: Bitcoin & Bitcoin-QT Unit Tests
   maintainers:
@@ -224,8 +365,8 @@
   srcname: bitcoin
   binname: bitcoin-tx
   visiblename: bitcoin-tx
-  version: "30.2"
-  origversion: 30.2-r3
+  version: "30.5"
+  origversion: 30.5-r0
   status: outdated
   summary: Bitcoin TX (Transaction Tool)
   maintainers:
@@ -238,8 +379,8 @@
     - bitcoin
     - bitcoin-debuginfo
   visiblename: bitcoin
-  version: "32.1"
-  origversion: 32.1-alt1
+  version: "32.2"
+  origversion: 32.2-alt1
   status: newest
   summary: peer-to-peer network based anonymous digital currency
   maintainers:
@@ -254,8 +395,8 @@
   binname: bitcoin-daemon
   visiblename: bitcoin-daemon
   version: "32.1"
-  origversion: 32.1-1
-  status: newest
+  origversion: 32.1-2
+  status: outdated
   summary: Fully validating Bitcoin peer-to-peer network node - daemon
   licenses:
     - MIT
@@ -265,8 +406,8 @@
   binname: bitcoin-tx
   visiblename: bitcoin-tx
   version: "32.1"
-  origversion: 32.1-1
-  status: newest
+  origversion: 32.1-2
+  status: outdated
   summary: Fully validating Bitcoin peer-to-peer network node - commandline tools
   licenses:
     - MIT
@@ -276,8 +417,8 @@
   binname: bitcoin-qt
   visiblename: bitcoin-qt
   version: "32.1"
-  origversion: 32.1-1
-  status: newest
+  origversion: 32.1-2
+  status: outdated
   summary: Fully validating Bitcoin peer-to-peer network node - GUI
   licenses:
     - MIT
@@ -289,32 +430,6 @@
   origversion: 31.1-1
   status: outdated
   summary: A peer-to-peer network based digital currency - Daemon
-  maintainers:
-    - dongcarl@aur
-    - achow101@aur
-  licenses:
-    - MIT
-- repo: aur
-  srcname: bitcoin-bin
-  binname: bitcoin-cli-bin
-  visiblename: bitcoin-cli-bin
-  version: "31.1"
-  origversion: 31.1-1
-  status: outdated
-  summary: A peer-to-peer network based digital currency - RPC client
-  maintainers:
-    - dongcarl@aur
-    - achow101@aur
-  licenses:
-    - MIT
-- repo: aur
-  srcname: bitcoin-bin
-  binname: bitcoin-qt-bin
-  visiblename: bitcoin-qt-bin
-  version: "31.1"
-  origversion: 31.1-1
-  status: outdated
-  summary: A peer-to-peer network based digital currency - Qt
   maintainers:
     - dongcarl@aur
     - achow101@aur
@@ -387,31 +502,43 @@
   visiblename: Bitcoin Core Wallet
   version: 32.1.0
   origversion: null
-  status: newest
+  status: outdated
   summary: A software-based online payment system
 - repo: chocolatey
   binname: bitcoin.install
   visiblename: Bitcoin Core Wallet (Install)
   version: 32.1.0
   origversion: null
-  status: newest
+  status: outdated
   summary: A software-based online payment system
 - repo: chocolatey
   binname: bitcoin.portable
   visiblename: Bitcoin Core Wallet (Portable)
   version: 32.1.0
   origversion: null
-  status: newest
+  status: outdated
   summary: A software-based online payment system
 - repo: chromebrew
   srcname: bitcoin_core
   visiblename: bitcoin_core
   version: "32.1"
   origversion: null
-  status: newest
+  status: outdated
   summary: Bitcoin Core is a full Bitcoin client and builds the backbone of the network.
   licenses:
     - MIT
+- repo: freebsd
+  srcname: net-p2p/bitcoin-daemon
+  binname: bitcoin-daemon
+  visiblename: net-p2p/bitcoin-daemon
+  version: "32.1"
+  origversion: "32.1_1"
+  status: outdated
+  summary: Virtual Peer-to-Peer Currency (Daemon)
+  maintainers:
+    - kbowling@freebsd.org
+  categories:
+    - net-p2p
 - repo: epel_9
   srcname: bitcoin-core
   binnames:
@@ -425,8 +552,8 @@
     - bitcoin-core-debuginfo
     - bitcoin-core-debugsource
   visiblename: bitcoin-core
-  version: "30.3"
-  origversion: 30.3-4.el9
+  version: "30.5"
+  origversion: 30.5-1.el9
   status: outdated
   summary: Peer to Peer Cryptographic Currency
   licenses:
@@ -448,24 +575,12 @@
   visiblename: bitcoin-core
   version: "32.1"
   origversion: 32.1-2.el10_3
-  status: newest
+  status: outdated
   summary: Peer to Peer Cryptographic Currency
   licenses:
     - MIT
   categories:
     - Unspecified
-- repo: nix_stable_25_11
-  srcname: bitcoin
-  visiblename: bitcoin
-  version: "31.0"
-  origversion: null
-  status: outdated
-  summary: Peer-to-peer electronic cash system
-  maintainers:
-    - pavol@rusnak.io
-    - roconnor@r6.ca
-  licenses:
-    - MIT
 - repo: fedora_42
   subrepo: updates
   srcname: bitcoin-core
@@ -499,7 +614,27 @@
   visiblename: bitcoin-core
   version: "32.1"
   origversion: 32.1-2.fc43
-  status: newest
+  status: outdated
+  summary: Peer to Peer Cryptographic Currency
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: updates
+  srcname: bitcoin-core
+  binnames:
+    - bitcoin-core
+    - libbitcoinkernel
+    - bitcoin-core-desktop
+    - libbitcoinkernel-devel
+    - bitcoin-core-utils
+    - bitcoin-core-server
+    - bitcoin-core-tests
+  visiblename: bitcoin-core
+  version: "32.1"
+  origversion: 32.1-2.fc44
+  status: outdated
   summary: Peer to Peer Cryptographic Currency
   licenses:
     - MIT
@@ -524,38 +659,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: openbsd
-  srcname: net/bitcoin
-  binname: bitcoin
-  visiblename: net/bitcoin
-  version: "32.1"
-  origversion: null
-  status: newest
-  summary: P2P payment system
-  maintainers:
-    - rsadowski@openbsd.org
-  categories:
-    - net
-- repo: fedora_44
-  subrepo: updates
-  srcname: bitcoin-core
-  binnames:
-    - bitcoin-core
-    - libbitcoinkernel
-    - bitcoin-core-desktop
-    - libbitcoinkernel-devel
-    - bitcoin-core-utils
-    - bitcoin-core-server
-    - bitcoin-core-tests
-  visiblename: bitcoin-core
-  version: "32.1"
-  origversion: 32.1-2.fc44
-  status: newest
-  summary: Peer to Peer Cryptographic Currency
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: fedora_45
   subrepo: updates
   srcname: bitcoin-core
@@ -570,7 +673,7 @@
   visiblename: bitcoin-core
   version: "32.1"
   origversion: 32.1-2.fc45
-  status: newest
+  status: outdated
   summary: Peer to Peer Cryptographic Currency
   licenses:
     - MIT
@@ -609,31 +712,19 @@
   visiblename: bitcoin-core
   version: "32.1"
   origversion: 32.1-2.fc46
-  status: newest
+  status: outdated
   summary: Peer to Peer Cryptographic Currency
   licenses:
     - MIT
   categories:
     - Unspecified
 - repo: freebsd
-  srcname: net-p2p/bitcoin-daemon
-  binname: bitcoin-daemon
-  visiblename: net-p2p/bitcoin-daemon
-  version: "32.1"
-  origversion: "32.1_1"
-  status: newest
-  summary: Virtual Peer-to-Peer Currency (Daemon)
-  maintainers:
-    - kbowling@freebsd.org
-  categories:
-    - net-p2p
-- repo: freebsd
   srcname: net-p2p/bitcoin-utils
   binname: bitcoin-utils
   visiblename: net-p2p/bitcoin-utils
   version: "32.1"
   origversion: "32.1_1"
-  status: newest
+  status: outdated
   summary: Virtual Peer-to-Peer Currency (CLI and Utilities)
   maintainers:
     - kbowling@freebsd.org
@@ -645,30 +736,46 @@
   visiblename: net-p2p/bitcoin
   version: "32.1"
   origversion: "32.1_1"
-  status: newest
+  status: outdated
   summary: Virtual Peer-to-Peer Currency Client (QT)
   maintainers:
     - kbowling@freebsd.org
   categories:
     - net-p2p
-- repo: nix_stable_25_11
-  srcname: bitcoind
-  visiblename: bitcoind
-  version: "31.0"
+- repo: gentoo
+  srcname: net-p2p/bitcoin-core
+  visiblename: net-p2p/bitcoin-core
+  version: "31.4"
   origversion: null
-  status: outdated
-  summary: Peer-to-peer electronic cash system
+  status: legacy
+  summary: Reference implementation of the Bitcoin cryptocurrency
   maintainers:
-    - pavol@rusnak.io
-    - roconnor@r6.ca
+    - gentoo@mattwhitlock.name
+    - proxy-maint@gentoo.org
   licenses:
     - MIT
+  categories:
+    - net-p2p
+- repo: gentoo
+  srcname: net-p2p/bitcoin-core
+  visiblename: net-p2p/bitcoin-core
+  version: "30.6"
+  origversion: null
+  status: legacy
+  summary: Reference implementation of the Bitcoin cryptocurrency
+  maintainers:
+    - gentoo@mattwhitlock.name
+    - proxy-maint@gentoo.org
+  licenses:
+    - MIT
+  categories:
+    - net-p2p
 - repo: gentoo
   srcname: net-p2p/bitcoin-core
   visiblename: net-p2p/bitcoin-core
   version: "32.1"
   origversion: null
-  status: newest
+  status: legacy
   summary: Reference implementation of the Bitcoin cryptocurrency
   maintainers:
     - gentoo@mattwhitlock.name
@@ -708,7 +815,7 @@
 - repo: gentoo
   srcname: net-p2p/bitcoin-core
   visiblename: net-p2p/bitcoin-core
-  version: "31.1"
+  version: "31.3"
   origversion: null
   status: legacy
   summary: Reference implementation of the Bitcoin cryptocurrency
@@ -722,7 +829,21 @@
 - repo: gentoo
   srcname: net-p2p/bitcoin-core
   visiblename: net-p2p/bitcoin-core
-  version: "30.3"
+  version: "32.2"
+  origversion: null
+  status: newest
+  summary: Reference implementation of the Bitcoin cryptocurrency
+  maintainers:
+    - gentoo@mattwhitlock.name
+    - proxy-maint@gentoo.org
+  licenses:
+    - MIT
+  categories:
+    - net-p2p
+- repo: gentoo
+  srcname: net-p2p/bitcoin-core
+  visiblename: net-p2p/bitcoin-core
+  version: "30.5"
   origversion: null
   status: legacy
   summary: Reference implementation of the Bitcoin cryptocurrency
@@ -739,14 +860,14 @@
   visiblename: bitcoin-core
   version: "32.1"
   origversion: null
-  status: newest
+  status: outdated
   summary: Bitcoin peer-to-peer client
 - repo: homebrew
   srcname: bitcoin
   visiblename: bitcoin
   version: "32.1"
   origversion: null
-  status: newest
+  status: outdated
   summary: Decentralized, peer to peer payment network
 - repo: homebrew
   srcname: bitcoin
@@ -760,12 +881,25 @@
   visiblename: Bitcoin Core
   version: "32.1"
   origversion: null
-  status: newest
+  status: outdated
   summary: Bitcoin client and wallet
+- repo: kaos
+  subrepo: apps
+  srcname: bitcoin
+  binname: bitcoin
+  visiblename: bitcoin
+  version: "32.1"
+  origversion: 32.1-1
+  status: outdated
+  summary: Bitcoin is a peer-to-peer network based digital currency
+  maintainers:
+    - demm@kaosx.us
+  licenses:
+    - MIT
 - repo: liguros_develop
   srcname: net-p2p/bitcoin-core
   visiblename: net-p2p/bitcoin-core
-  version: "31.1"
+  version: "31.3"
   origversion: null
   status: legacy
   summary: Reference implementation of the Bitcoin cryptocurrency
@@ -779,7 +913,61 @@
 - repo: liguros_develop
   srcname: net-p2p/bitcoin-core
   visiblename: net-p2p/bitcoin-core
-  version: "30.3"
+  version: "32.2"
+  origversion: null
+  status: newest
+  summary: Reference implementation of the Bitcoin cryptocurrency
+  maintainers:
+    - gentoo@mattwhitlock.name
+    - proxy-maint@gentoo.org
+  licenses:
+    - MIT
+  categories:
+    - net-p2p
+- repo: liguros_develop
+  srcname: net-p2p/bitcoin-core
+  visiblename: net-p2p/bitcoin-core
+  version: "30.5"
+  origversion: null
+  status: legacy
+  summary: Reference implementation of the Bitcoin cryptocurrency
+  maintainers:
+    - gentoo@mattwhitlock.name
+    - proxy-maint@gentoo.org
+  licenses:
+    - MIT
+  categories:
+    - net-p2p
+- repo: nix_stable_26_05
+  srcname: bitcoind
+  visiblename: bitcoind
+  version: "32.1"
+  origversion: null
+  status: outdated
+  summary: Peer-to-peer electronic cash system
+  maintainers:
+    - pavol@rusnak.io
+    - roconnor@r6.ca
+  licenses:
+    - MIT
+- repo: liguros_develop
+  srcname: net-p2p/bitcoin-core
+  visiblename: net-p2p/bitcoin-core
+  version: "31.4"
+  origversion: null
+  status: legacy
+  summary: Reference implementation of the Bitcoin cryptocurrency
+  maintainers:
+    - gentoo@mattwhitlock.name
+    - proxy-maint@gentoo.org
+  licenses:
+    - MIT
+  categories:
+    - net-p2p
+- repo: liguros_develop
+  srcname: net-p2p/bitcoin-core
+  visiblename: net-p2p/bitcoin-core
+  version: "30.6"
   origversion: null
   status: legacy
   summary: Reference implementation of the Bitcoin cryptocurrency
@@ -809,7 +997,7 @@
   visiblename: net-p2p/bitcoin-core
   version: "32.1"
   origversion: null
-  status: newest
+  status: legacy
   summary: Reference implementation of the Bitcoin cryptocurrency
   maintainers:
     - gentoo@mattwhitlock.name
@@ -818,6 +1006,19 @@
     - MIT
   categories:
     - net-p2p
+- repo: vaur
+  srcname: bitcoin-bin
+  binname: bitcoin-daemon-bin
+  visiblename: bitcoin-daemon-bin
+  version: "31.1"
+  origversion: 31.1-1
+  status: outdated
+  summary: A peer-to-peer network based digital currency - Daemon
+  maintainers:
+    - dongcarl@aur
+    - achow101@aur
+  licenses:
+    - MIT
 - repo: liguros_develop
   srcname: net-p2p/bitcoin-core
   visiblename: net-p2p/bitcoin-core
@@ -869,8 +1070,8 @@
     - bitcoind
     - bitcoin-qt
   visiblename: bitcoin
-  version: "32.1"
-  origversion: 32.1-1.mga11
+  version: "32.2"
+  origversion: 32.2-1.mga11
   status: newest
   summary: Bitcoin payment network
   licenses:
@@ -883,8 +1084,8 @@
   binname: bitcoin-daemon
   visiblename: bitcoin-daemon
   version: "32.1"
-  origversion: 32.1-1
-  status: newest
+  origversion: 32.1-2
+  status: outdated
   summary: Fully validating Bitcoin peer-to-peer network node - daemon
   licenses:
     - MIT
@@ -894,8 +1095,8 @@
   binname: bitcoin-qt
   visiblename: bitcoin-qt
   version: "32.1"
-  origversion: 32.1-1
-  status: newest
+  origversion: 32.1-2
+  status: outdated
   summary: Fully validating Bitcoin peer-to-peer network node - GUI
   licenses:
     - MIT
@@ -905,19 +1106,8 @@
   binname: bitcoin-tx
   visiblename: bitcoin-tx
   version: "32.1"
-  origversion: 32.1-1
-  status: newest
-  summary: Fully validating Bitcoin peer-to-peer network node - commandline tools
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: bitcoin
-  binname: bitcoin-tx
-  visiblename: bitcoin-tx
-  version: "32.1"
-  origversion: 32.1-1
-  status: newest
+  origversion: 32.1-2
+  status: outdated
   summary: Fully validating Bitcoin peer-to-peer network node - commandline tools
   licenses:
     - MIT
@@ -927,8 +1117,8 @@
   binname: bitcoin-qt
   visiblename: bitcoin-qt
   version: "32.1"
-  origversion: 32.1-1
-  status: newest
+  origversion: 32.1-2
+  status: outdated
   summary: Fully validating Bitcoin peer-to-peer network node - GUI
   licenses:
     - MIT
@@ -938,9 +1128,20 @@
   binname: bitcoin-daemon
   visiblename: bitcoin-daemon
   version: "32.1"
-  origversion: 32.1-1
-  status: newest
+  origversion: 32.1-2
+  status: outdated
   summary: Fully validating Bitcoin peer-to-peer network node - daemon
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: bitcoin
+  binname: bitcoin-tx
+  visiblename: bitcoin-tx
+  version: "32.1"
+  origversion: 32.1-2
+  status: outdated
+  summary: Fully validating Bitcoin peer-to-peer network node - commandline tools
   licenses:
     - MIT
 - repo: manjaro_unstable
@@ -949,8 +1150,8 @@
   binname: bitcoin-daemon
   visiblename: bitcoin-daemon
   version: "32.1"
-  origversion: 32.1-1
-  status: newest
+  origversion: 32.1-2
+  status: outdated
   summary: Fully validating Bitcoin peer-to-peer network node - daemon
   licenses:
     - MIT
@@ -960,8 +1161,8 @@
   binname: bitcoin-tx
   visiblename: bitcoin-tx
   version: "32.1"
-  origversion: 32.1-1
-  status: newest
+  origversion: 32.1-2
+  status: outdated
   summary: Fully validating Bitcoin peer-to-peer network node - commandline tools
   licenses:
     - MIT
@@ -971,8 +1172,8 @@
   binname: bitcoin-qt
   visiblename: bitcoin-qt
   version: "32.1"
-  origversion: 32.1-1
-  status: newest
+  origversion: 32.1-2
+  status: outdated
   summary: Fully validating Bitcoin peer-to-peer network node - GUI
   licenses:
     - MIT
@@ -981,19 +1182,43 @@
   visiblename: bitcoin
   version: "32.1"
   origversion: null
-  status: newest
+  status: outdated
   summary: Peer-to-peer electronic cash system
   maintainers:
     - pavol@rusnak.io
     - roconnor@r6.ca
   licenses:
     - MIT
-- repo: nix_stable_26_05
+- repo: openbsd
+  srcname: net/bitcoin
+  binname: bitcoin
+  visiblename: net/bitcoin
+  version: "32.1"
+  origversion: null
+  status: outdated
+  summary: P2P payment system
+  maintainers:
+    - rsadowski@openbsd.org
+  categories:
+    - net
+- repo: nix_stable_26_11
+  srcname: bitcoin
+  visiblename: bitcoin
+  version: "32.1"
+  origversion: null
+  status: outdated
+  summary: Peer-to-peer electronic cash system
+  maintainers:
+    - pavol@rusnak.io
+    - roconnor@r6.ca
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: bitcoind
   visiblename: bitcoind
   version: "32.1"
   origversion: null
-  status: newest
+  status: outdated
   summary: Peer-to-peer electronic cash system
   maintainers:
     - pavol@rusnak.io
@@ -1005,7 +1230,7 @@
   visiblename: bitcoin
   version: "32.1"
   origversion: null
-  status: newest
+  status: outdated
   summary: Peer-to-peer electronic cash system
   maintainers:
     - pavol@rusnak.io
@@ -1017,7 +1242,7 @@
   visiblename: bitcoind
   version: "32.1"
   origversion: null
-  status: newest
+  status: outdated
   summary: Peer-to-peer electronic cash system
   maintainers:
     - pavol@rusnak.io
@@ -1041,7 +1266,7 @@
   visiblename: net/bitcoin
   version: "32.1"
   origversion: null
-  status: newest
+  status: outdated
   summary: P2P payment system
   maintainers:
     - rsadowski@openbsd.org
@@ -1053,8 +1278,8 @@
   binnames:
     - bitcoin
   visiblename: bitcoin
-  version: "32.1"
-  origversion: 32.1-1mamba
+  version: "32.2"
+  origversion: 32.2-1mamba
   status: newest
   summary: A frontend for the bitcoin cryptocurrency
   maintainers:
@@ -1075,46 +1300,13 @@
     - bitcoin-test
   visiblename: bitcoin
   version: "32.1"
-  origversion: 32.1-1.1
-  status: newest
+  origversion: 32.1-1.2
+  status: outdated
   summary: P2P Digital Currency
   licenses:
     - MIT
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: bitcoin
-  binname: bitcoin-tx
-  visiblename: bitcoin-tx
-  version: "32.1"
-  origversion: 32.1-1
-  status: newest
-  summary: Fully validating Bitcoin peer-to-peer network node - commandline tools
-  licenses:
-    - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: bitcoin
-  binname: bitcoin-daemon
-  visiblename: bitcoin-daemon
-  version: "32.1"
-  origversion: 32.1-1
-  status: newest
-  summary: Fully validating Bitcoin peer-to-peer network node - daemon
-  licenses:
-    - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: bitcoin
-  binname: bitcoin-qt
-  visiblename: bitcoin-qt
-  version: "32.1"
-  origversion: 32.1-1
-  status: newest
-  summary: Fully validating Bitcoin peer-to-peer network node - GUI
-  licenses:
-    - MIT
 - repo: pkgsrc_2026_2
   srcname: finance/bitcoin
   binname: bitcoin
@@ -1144,8 +1336,8 @@
   binname: bitcoin
   visiblename: finance/bitcoin
   version: "32.1"
-  origversion: null
-  status: newest
+  origversion: 32.1nb3
+  status: outdated
   summary: P2P electronic cash system
   maintainers:
     - khorben@defora.org
@@ -1155,216 +1347,124 @@
   srcname: bitcoin
   binname: bitcoin
   visiblename: bitcoin
-  version: "32.1"
+  version: "32.2"
   origversion: null
   status: newest
   summary: Bitcoin Core
   maintainers:
     - termux@github
-- repo: wikidata
-  srcname: Q18198917
-  visiblename: Bitcoin Core
-  version: "32.1"
-  origversion: null
-  status: newest
-  summary: cryptocurrency wallet and node for Bitcoin
-  licenses:
-    - MIT License
-- repo: pclinuxos
-  srcname: bitcoin
-  visiblename: bitcoin
-  version: 0.15.0.1
-  origversion: 0.15.0.1-1pclos2017
+- repo: vaur
+  srcname: bitcoin-bin
+  binname: bitcoin-cli-bin
+  visiblename: bitcoin-cli-bin
+  version: "31.1"
+  origversion: 31.1-1
   status: outdated
-  summary: Bitcoin payment network
-  categories:
-    - Office
-  vulnerable: true
+  summary: A peer-to-peer network based digital currency - RPC client
+  maintainers:
+    - dongcarl@aur
+    - achow101@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: bitcoin-bin
+  binname: bitcoin-qt-bin
+  visiblename: bitcoin-qt-bin
+  version: "31.1"
+  origversion: 31.1-1
+  status: outdated
+  summary: A peer-to-peer network based digital currency - Qt
+  maintainers:
+    - dongcarl@aur
+    - achow101@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: bitcoin-bin
+  binname: bitcoin-tx-bin
+  visiblename: bitcoin-tx-bin
+  version: "31.1"
+  origversion: 31.1-1
+  status: outdated
+  summary: A peer-to-peer network based digital currency - Transaction tool
+  maintainers:
+    - dongcarl@aur
+    - achow101@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: bitcoin-bin
+  binname: bitcoin-util-bin
+  visiblename: bitcoin-util-bin
+  version: "31.1"
+  origversion: 31.1-1
+  status: outdated
+  summary: A peer-to-peer network based digital currency - Utility
+  maintainers:
+    - dongcarl@aur
+    - achow101@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: bitcoin-bin
+  binname: bitcoin-wallet-bin
+  visiblename: bitcoin-wallet-bin
+  version: "31.1"
+  origversion: 31.1-1
+  status: outdated
+  summary: A peer-to-peer network based digital currency - Wallet
+  maintainers:
+    - dongcarl@aur
+    - achow101@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: bitcoin-core-git
+  binname: bitcoin-core-git
+  visiblename: bitcoin-core-git
+  version: "20210115"
+  origversion: 20210115-1
+  status: rolling
+  summary: Bitcoin Core headless P2P node
+  maintainers:
+    - evabackstrom@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: bitcoin-git
+  binname: bitcoin-git
+  visiblename: bitcoin-git
+  version: 31.99.0.r49473
+  origversion: 31.99.0.r49473-1
+  status: rolling
+  summary: 'Bitcoin is a peer-to-peer network based digital currency. This package provides bitcoin-core binaries: bitcoind, bitcoin-qt, bitcoin-tx, and bitcoin-cli'
+  maintainers:
+    - pizzaman@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: bitcoin-gui-git
+  binname: bitcoin-gui-git
+  visiblename: bitcoin-gui-git
+  version: v0.21.1.r15.g926f76cb20
+  origversion: v0.21.1.r15.g926f76cb20-1
+  status: rolling
+  summary: Most recent stable branch, UPNP disabled, w/ Bitcoin binaries, dev tools, GUI, and wallet
+  maintainers:
+    - uncle@aur
+  licenses:
+    - MIT
 - repo: npackd_stable64
   srcname: bitcoin-core64
   binname: bitcoin-core64
   visiblename: Bitcoin Core 64 bit
-  version: "22"
+  version: 0.12.1
   origversion: null
   status: legacy
   licenses:
     - MIT license
   categories:
     - Finance
-  vulnerable: true
-- repo: npackd_stable64
-  srcname: bitcoin-core64
-  binname: bitcoin-core64
-  visiblename: Bitcoin Core 64 bit
-  version: "25"
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT license
-  categories:
-    - Finance
-  vulnerable: true
-- repo: npackd_stable64
-  srcname: bitcoin-core64
-  binname: bitcoin-core64
-  visiblename: Bitcoin Core 64 bit
-  version: "27"
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT license
-  categories:
-    - Finance
-  vulnerable: true
-- repo: npackd_stable64
-  srcname: bitcoin-core64
-  binname: bitcoin-core64
-  visiblename: Bitcoin Core 64 bit
-  version: "0.18"
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT license
-  categories:
-    - Finance
-  vulnerable: true
-- repo: npackd_stable64
-  srcname: bitcoin-core64
-  binname: bitcoin-core64
-  visiblename: Bitcoin Core 64 bit
-  version: 0.18.1
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT license
-  categories:
-    - Finance
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: bitcoin
-  binname: bitcoin-openrc
-  visiblename: bitcoin-openrc
-  version: "23.0"
-  origversion: 23.0-r3
-  status: outdated
-  summary: Decentralized P2P electronic cash system (OpenRC init scripts)
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: bitcoin
-  binname: bitcoin-bench
-  visiblename: bitcoin-bench
-  version: "23.0"
-  origversion: 23.0-r3
-  status: outdated
-  summary: Bitcoin Benchmarking Tools)
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: bitcoin
-  binname: bitcoin
-  visiblename: bitcoin
-  version: "23.0"
-  origversion: 23.0-r3
-  status: outdated
-  summary: Decentralized P2P electronic cash system
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: bitcoin
-  binname: bitcoin-qt
-  visiblename: bitcoin-qt
-  version: "23.0"
-  origversion: 23.0-r3
-  status: outdated
-  summary: Bitcoin with a Qt frontend & QR Code support
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: bitcoin
-  binname: bitcoin-tx
-  visiblename: bitcoin-tx
-  version: "23.0"
-  origversion: 23.0-r3
-  status: outdated
-  summary: Bitcoin TX (Transaction Tool)
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: bitcoin
-  binname: bitcoin-cli
-  visiblename: bitcoin-cli
-  version: "23.0"
-  origversion: 23.0-r3
-  status: outdated
-  summary: Bitcoin CLI
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: bitcoin
-  binname: bitcoin-dev
-  visiblename: bitcoin-dev
-  version: "23.0"
-  origversion: 23.0-r3
-  status: outdated
-  summary: Decentralized P2P electronic cash system
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: bitcoin
-  binname: bitcoin-tests
-  visiblename: bitcoin-tests
-  version: "23.0"
-  origversion: 23.0-r3
-  status: outdated
-  summary: Bitcoin & Bitcoin-QT Unit Tests)
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: bitcoin
-  binname: bitcoin-doc
-  visiblename: bitcoin-doc
-  version: "23.0"
-  origversion: 23.0-r3
-  status: outdated
-  summary: Decentralized P2P electronic cash system (documentation)
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - MIT
   vulnerable: true
 - repo: alpine_3_18
   subrepo: community
@@ -1379,6 +1479,18 @@
     - developer@it-offshore.co.uk
   licenses:
     - MIT
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: bitcoin-core64
+  binname: bitcoin-core64
+  visiblename: Bitcoin Core 64 bit
+  version: "0.13"
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT license
+  categories:
+    - Finance
   vulnerable: true
 - repo: alpine_3_18
   subrepo: community
@@ -1421,18 +1533,6 @@
     - developer@it-offshore.co.uk
   licenses:
     - MIT
-  vulnerable: true
-- repo: npackd_stable64
-  srcname: bitcoin-core64
-  binname: bitcoin-core64
-  visiblename: Bitcoin Core 64 bit
-  version: "0.21"
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT license
-  categories:
-    - Finance
   vulnerable: true
 - repo: alpine_3_18
   subrepo: community
@@ -1686,6 +1786,19 @@
   licenses:
     - MIT
   vulnerable: true
+- repo: nix_stable_25_05
+  srcname: bitcoind
+  visiblename: bitcoind
+  version: "29.0"
+  origversion: null
+  status: outdated
+  summary: Peer-to-peer electronic cash system
+  maintainers:
+    - pavol@rusnak.io
+    - roconnor@r6.ca
+  licenses:
+    - MIT
+  vulnerable: true
 - repo: alpine_3_20
   subrepo: community
   srcname: bitcoin
@@ -1727,18 +1840,6 @@
     - developer@it-offshore.co.uk
   licenses:
     - MIT
-  vulnerable: true
-- repo: npackd_stable64
-  srcname: bitcoin-core64
-  binname: bitcoin-core64
-  visiblename: Bitcoin Core 64 bit
-  version: 0.19.0.1
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT license
-  categories:
-    - Finance
   vulnerable: true
 - repo: alpine_3_20
   subrepo: community
@@ -1880,18 +1981,6 @@
   licenses:
     - MIT
   vulnerable: true
-- repo: npackd_stable64
-  srcname: bitcoin-core64
-  binname: bitcoin-core64
-  visiblename: Bitcoin Core 64 bit
-  version: 0.19.1
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT license
-  categories:
-    - Finance
-  vulnerable: true
 - repo: alpine_3_21
   subrepo: community
   srcname: bitcoin
@@ -1989,6 +2078,18 @@
     - developer@it-offshore.co.uk
   licenses:
     - MIT
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: bitcoin-core64
+  binname: bitcoin-core64
+  visiblename: Bitcoin Core 64 bit
+  version: 0.13.2
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT license
+  categories:
+    - Finance
   vulnerable: true
 - repo: alpine_3_22
   subrepo: community
@@ -2175,18 +2276,6 @@
   categories:
     - Networking/Other
   vulnerable: true
-- repo: npackd_stable64
-  srcname: bitcoin-core64
-  binname: bitcoin-core64
-  visiblename: Bitcoin Core 64 bit
-  version: "0.20"
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT license
-  categories:
-    - Finance
-  vulnerable: true
 - repo: epel_8
   srcname: bitcoin-core
   visiblename: bitcoin-core
@@ -2199,27 +2288,20 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: fedora_39
-  subrepo: updates
-  srcname: bitcoin-core
-  binnames:
-    - bitcoin-core-desktop
-    - bitcoin-core-devel
-    - bitcoin-core-utils
-    - bitcoin-core-server
-    - bitcoin-core-debuginfo
-    - bitcoin-core-debugsource
-  visiblename: bitcoin-core
-  version: "28.0"
-  origversion: 28.0-3.fc39
+- repo: nix_stable_25_05
+  srcname: bitcoin
+  visiblename: bitcoin
+  version: "29.0"
+  origversion: null
   status: outdated
-  summary: Peer to Peer Cryptographic Currency
+  summary: Peer-to-peer electronic cash system
+  maintainers:
+    - pavol@rusnak.io
+    - roconnor@r6.ca
   licenses:
     - MIT
-  categories:
-    - Unspecified
   vulnerable: true
-- repo: fedora_39
+- repo: fedora_40
   subrepo: release
   srcname: bitcoin-core
   binnames:
@@ -2231,8 +2313,8 @@
     - bitcoin-core-debuginfo
     - bitcoin-core-debugsource
   visiblename: bitcoin-core
-  version: "25.0"
-  origversion: 25.0-3.fc39
+  version: "26.0"
+  origversion: 26.0-3.fc40
   status: legacy
   summary: Peer to Peer Cryptographic Currency
   licenses:
@@ -2260,21 +2342,18 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: fedora_40
-  subrepo: release
+- repo: fedora_41
+  subrepo: updates
   srcname: bitcoin-core
   binnames:
     - bitcoin-core-desktop
-    - bitcoin-core-libs
     - bitcoin-core-devel
     - bitcoin-core-utils
     - bitcoin-core-server
-    - bitcoin-core-debuginfo
-    - bitcoin-core-debugsource
   visiblename: bitcoin-core
-  version: "26.0"
-  origversion: 26.0-3.fc40
-  status: legacy
+  version: "29.2"
+  origversion: 29.2-1.fc41
+  status: outdated
   summary: Peer to Peer Cryptographic Currency
   licenses:
     - MIT
@@ -2294,24 +2373,6 @@
   version: "27.1"
   origversion: 27.1-2.fc41
   status: legacy
-  summary: Peer to Peer Cryptographic Currency
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_41
-  subrepo: updates
-  srcname: bitcoin-core
-  binnames:
-    - bitcoin-core-desktop
-    - bitcoin-core-devel
-    - bitcoin-core-utils
-    - bitcoin-core-server
-  visiblename: bitcoin-core
-  version: "29.2"
-  origversion: 29.2-1.fc41
-  status: outdated
   summary: Peer to Peer Cryptographic Currency
   licenses:
     - MIT
@@ -2358,43 +2419,13 @@
   srcname: bitcoin-core64
   binname: bitcoin-core64
   visiblename: Bitcoin Core 64 bit
-  version: 0.20.1
+  version: 0.11.2
   origversion: null
   status: legacy
   licenses:
     - MIT license
   categories:
     - Finance
-  vulnerable: true
-- repo: gentoo
-  srcname: net-p2p/bitcoin-core
-  visiblename: net-p2p/bitcoin-core
-  version: "29.4"
-  origversion: null
-  status: legacy
-  summary: Reference implementation of the Bitcoin cryptocurrency
-  maintainers:
-    - gentoo@mattwhitlock.name
-    - proxy-maint@gentoo.org
-  licenses:
-    - MIT
-  categories:
-    - net-p2p
-  vulnerable: true
-- repo: gentoo
-  srcname: net-p2p/bitcoin-core
-  visiblename: net-p2p/bitcoin-core
-  version: "29.5"
-  origversion: null
-  status: legacy
-  summary: Reference implementation of the Bitcoin cryptocurrency
-  maintainers:
-    - gentoo@mattwhitlock.name
-    - proxy-maint@gentoo.org
-  licenses:
-    - MIT
-  categories:
-    - net-p2p
   vulnerable: true
 - repo: liguros_stable
   srcname: net-p2p/bitcoin-core
@@ -2411,60 +2442,6 @@
   categories:
     - net-p2p
   vulnerable: true
-- repo: liguros_develop
-  srcname: net-p2p/bitcoin-core
-  visiblename: net-p2p/bitcoin-core
-  version: "29.5"
-  origversion: null
-  status: legacy
-  summary: Reference implementation of the Bitcoin cryptocurrency
-  maintainers:
-    - gentoo@mattwhitlock.name
-    - proxy-maint@gentoo.org
-  licenses:
-    - MIT
-  categories:
-    - net-p2p
-  vulnerable: true
-- repo: liguros_develop
-  srcname: net-p2p/bitcoin-core
-  visiblename: net-p2p/bitcoin-core
-  version: "29.4"
-  origversion: null
-  status: legacy
-  summary: Reference implementation of the Bitcoin cryptocurrency
-  maintainers:
-    - gentoo@mattwhitlock.name
-    - proxy-maint@gentoo.org
-  licenses:
-    - MIT
-  categories:
-    - net-p2p
-  vulnerable: true
-- repo: npackd_stable64
-  srcname: bitcoin-core64
-  binname: bitcoin-core64
-  visiblename: Bitcoin Core 64 bit
-  version: 0.17.0.1
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT license
-  categories:
-    - Finance
-  vulnerable: true
-- repo: npackd_stable64
-  srcname: bitcoin-core64
-  binname: bitcoin-core64
-  visiblename: Bitcoin Core 64 bit
-  version: 0.17.1
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT license
-  categories:
-    - Finance
-  vulnerable: true
 - repo: nix_stable_24_05
   srcname: bitcoin
   visiblename: bitcoin
@@ -2508,32 +2485,6 @@
   srcname: bitcoind
   visiblename: bitcoind
   version: "28.0"
-  origversion: null
-  status: outdated
-  summary: Peer-to-peer electronic cash system
-  maintainers:
-    - pavol@rusnak.io
-    - roconnor@r6.ca
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: nix_stable_25_05
-  srcname: bitcoin
-  visiblename: bitcoin
-  version: "29.0"
-  origversion: null
-  status: outdated
-  summary: Peer-to-peer electronic cash system
-  maintainers:
-    - pavol@rusnak.io
-    - roconnor@r6.ca
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: nix_stable_25_05
-  srcname: bitcoind
-  visiblename: bitcoind
-  version: "29.0"
   origversion: null
   status: outdated
   summary: Peer-to-peer electronic cash system
@@ -2643,7 +2594,7 @@
   srcname: bitcoin-core64
   binname: bitcoin-core64
   visiblename: Bitcoin Core 64 bit
-  version: 0.11.2
+  version: 0.17.0.1
   origversion: null
   status: legacy
   licenses:
@@ -2655,7 +2606,7 @@
   srcname: bitcoin-core64
   binname: bitcoin-core64
   visiblename: Bitcoin Core 64 bit
-  version: 0.12.1
+  version: 0.17.1
   origversion: null
   status: legacy
   licenses:
@@ -2667,7 +2618,7 @@
   srcname: bitcoin-core64
   binname: bitcoin-core64
   visiblename: Bitcoin Core 64 bit
-  version: "0.13"
+  version: "0.18"
   origversion: null
   status: legacy
   licenses:
@@ -2679,7 +2630,67 @@
   srcname: bitcoin-core64
   binname: bitcoin-core64
   visiblename: Bitcoin Core 64 bit
-  version: 0.13.2
+  version: 0.18.1
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT license
+  categories:
+    - Finance
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: bitcoin-core64
+  binname: bitcoin-core64
+  visiblename: Bitcoin Core 64 bit
+  version: 0.19.0.1
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT license
+  categories:
+    - Finance
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: bitcoin-core64
+  binname: bitcoin-core64
+  visiblename: Bitcoin Core 64 bit
+  version: 0.19.1
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT license
+  categories:
+    - Finance
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: bitcoin-core64
+  binname: bitcoin-core64
+  visiblename: Bitcoin Core 64 bit
+  version: "0.20"
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT license
+  categories:
+    - Finance
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: bitcoin-core64
+  binname: bitcoin-core64
+  visiblename: Bitcoin Core 64 bit
+  version: 0.20.1
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT license
+  categories:
+    - Finance
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: bitcoin-core64
+  binname: bitcoin-core64
+  visiblename: Bitcoin Core 64 bit
+  version: "0.21"
   origversion: null
   status: legacy
   licenses:
@@ -2692,6 +2703,42 @@
   binname: bitcoin-core64
   visiblename: Bitcoin Core 64 bit
   version: 0.21.1
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT license
+  categories:
+    - Finance
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: bitcoin-core64
+  binname: bitcoin-core64
+  visiblename: Bitcoin Core 64 bit
+  version: "22"
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT license
+  categories:
+    - Finance
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: bitcoin-core64
+  binname: bitcoin-core64
+  visiblename: Bitcoin Core 64 bit
+  version: "25"
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT license
+  categories:
+    - Finance
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: bitcoin-core64
+  binname: bitcoin-core64
+  visiblename: Bitcoin Core 64 bit
+  version: "27"
   origversion: null
   status: legacy
   licenses:
@@ -2750,6 +2797,16 @@
   categories:
     - Productivity/Networking/Other
   vulnerable: true
+- repo: pclinuxos
+  srcname: bitcoin
+  visiblename: bitcoin
+  version: 0.15.0.1
+  origversion: 0.15.0.1-1pclos2017
+  status: outdated
+  summary: Bitcoin payment network
+  categories:
+    - Office
+  vulnerable: true
 - repo: pisi_contrib
   srcname: 0oldpackage/Bitcoin
   visiblename: bitcoin
@@ -2768,7 +2825,7 @@
   srcname: bitcoin
   visiblename: bitcoin
   version: "27.0"
-  origversion: 27.0-1
+  origversion: 27.0-2
   status: outdated
   vulnerable: true
 - repo: raspbian_oldstable
