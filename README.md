@@ -47,36 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 92,554 · **Forks**: 39,607 · **Open issues**: 9,374 · **Contributors**: 1,103
+- **Stars**: 92,569 · **Forks**: 39,607 · **Open issues**: 9,375 · **Contributors**: 1,103
 
 ## Totals (cumulative)
 
-- **Releases**: 74 · **Merged PRs**: 17436 · **Open PRs**: 502 · **Closed issues**: 8967 · **Open issues**: 407 · **Commits**: 52111
+- **Releases**: 74 · **Merged PRs**: 17436 · **Open PRs**: 504 · **Closed issues**: 8967 · **Open issues**: 408 · **Commits**: 52111
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 67 | 97 | 28 | 61 | 136 |
-| last60d | 2026-10-28 | 6 | 187 | 199 | 49 | 81 | 500 |
-| 90d | 2026-09-28 | 6 | 323 | 260 | 76 | 101 | 840 |
-| last180d | 2026-06-30 | 9 | 693 | 370 | 127 | 132 | 2021 |
-| 360d | 2026-01-01 | 14 | 1387 | 441 | 303 | 166 | 4228 |
-| last720d | 2025-01-06 | 21 | 2505 | 470 | 819 | 239 | 8551 |
-
-## Distribution status
-
-Reported by **222** distros on [repology.org](https://repology.org/project/bitcoin). **6** are ✅ on the latest upstream release, **163** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `32.1` | ⚠️ outdated |
-| Homebrew | `32.1` | ⚠️ outdated |
-| Fedora rawhide | `32.1` | ⚠️ outdated |
-| Nix unstable | `32.1` | ⚠️ outdated |
-| Void | `25.1` | ⚠️ outdated |
-| Alpine edge | `30.5` | ⚠️ outdated |
-| openSUSE Tumbleweed | `32.1` | ⚠️ outdated |
+| 30d | 2026-11-28 | 0 | 67 | 97 | 28 | 62 | 136 |
+| last60d | 2026-10-29 | 2 | 185 | 201 | 48 | 80 | 500 |
+| 90d | 2026-09-29 | 6 | 317 | 261 | 76 | 102 | 840 |
+| last180d | 2026-07-01 | 9 | 690 | 372 | 125 | 130 | 2021 |
+| 360d | 2026-01-02 | 14 | 1383 | 443 | 302 | 166 | 4228 |
+| last720d | 2025-01-07 | 21 | 2502 | 472 | 818 | 240 | 8518 |
 
 ## Improve this data
 
@@ -87,4 +73,4 @@ Install metadata for bitcoin lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:47:15Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:51:13Z._
