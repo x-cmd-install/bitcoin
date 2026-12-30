@@ -14,7 +14,7 @@ x install bitcoin
 
 ## Code insight
 
-Total: **736,519** lines of code across **2138** files in the top 5 languages.
+Total: **736,520** lines of code across **2138** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -42,27 +42,41 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v32.2` (2026-12-29)
-- **Last commit**: 2026-12-29
+- **Latest**: `v30.6` (2026-12-29)
+- **Last commit**: 2026-12-30
 
 ## Popularity
 
-- **Stars**: 92,584 · **Forks**: 39,607 · **Open issues**: 9,375 · **Contributors**: 1,104
+- **Stars**: 92,586 · **Forks**: 39,618 · **Open issues**: 9,377 · **Contributors**: 1,104
 
 ## Totals (cumulative)
 
-- **Releases**: 75 · **Merged PRs**: 17440 · **Open PRs**: 504 · **Closed issues**: 8967 · **Open issues**: 408 · **Commits**: 52126
+- **Releases**: 77 · **Merged PRs**: 17441 · **Open PRs**: 507 · **Closed issues**: 8967 · **Open issues**: 410 · **Commits**: 52128
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 66 | 97 | 28 | 59 | 147 |
-| last60d | 2026-10-30 | 3 | 178 | 199 | 46 | 80 | 511 |
-| 90d | 2026-09-30 | 7 | 317 | 258 | 73 | 102 | 851 |
-| last180d | 2026-07-02 | 10 | 692 | 370 | 124 | 129 | 2036 |
-| 360d | 2026-01-03 | 14 | 1385 | 443 | 300 | 166 | 4243 |
-| last720d | 2025-01-08 | 22 | 2505 | 472 | 818 | 240 | 8526 |
+| 30d | 2026-11-30 | 3 | 64 | 96 | 28 | 60 | 148 |
+| last60d | 2026-10-31 | 5 | 178 | 201 | 45 | 82 | 512 |
+| 90d | 2026-10-01 | 9 | 311 | 259 | 73 | 103 | 852 |
+| last180d | 2026-07-03 | 12 | 688 | 372 | 124 | 130 | 2037 |
+| 360d | 2026-01-04 | 16 | 1386 | 446 | 300 | 168 | 4244 |
+| last720d | 2025-01-09 | 24 | 2498 | 475 | 818 | 242 | 8520 |
+
+## Distribution status
+
+Reported by **222** distros on [repology.org](https://repology.org/project/bitcoin). **9** are ✅ on the latest upstream release, **160** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `32.1` | ⚠️ outdated |
+| Homebrew | `32.1` | ⚠️ outdated |
+| Fedora rawhide | `32.1` | ⚠️ outdated |
+| Nix unstable | `32.1` | ⚠️ outdated |
+| Void | `25.1` | ⚠️ outdated |
+| Alpine edge | `30.5` | ⚠️ outdated |
+| openSUSE Tumbleweed | `32.2` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +87,4 @@ Install metadata for bitcoin lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:53:06Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:39:03Z._
