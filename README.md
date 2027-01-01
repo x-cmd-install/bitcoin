@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 92,593 · **Forks**: 39,623 · **Open issues**: 9,379 · **Contributors**: 1,104
+- **Stars**: 92,604 · **Forks**: 39,623 · **Open issues**: 9,379 · **Contributors**: 1,104
 
 ## Totals (cumulative)
 
@@ -57,26 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 60 | 90 | 28 | 61 | 148 |
-| last60d | 2026-11-01 | 5 | 178 | 203 | 45 | 84 | 512 |
-| 90d | 2026-10-02 | 9 | 302 | 258 | 72 | 103 | 852 |
-| last180d | 2026-07-04 | 12 | 685 | 373 | 124 | 132 | 2037 |
-| 360d | 2026-01-05 | 16 | 1384 | 447 | 297 | 170 | 4244 |
-| last720d | 2025-01-10 | 24 | 2495 | 476 | 816 | 244 | 8501 |
-
-## Distribution status
-
-Reported by **222** distros on [repology.org](https://repology.org/project/bitcoin). **16** are ✅ on the latest upstream release, **153** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `32.2` | ✅ latest |
-| Homebrew | `32.1` | ⚠️ outdated |
-| Fedora rawhide | `32.1` | ⚠️ outdated |
-| Nix unstable | `32.2` | ✅ latest |
-| Void | `25.1` | ⚠️ outdated |
-| Alpine edge | `30.5` | ⚠️ outdated |
-| openSUSE Tumbleweed | `32.2` | ✅ latest |
+| 30d | 2026-12-02 | 3 | 49 | 83 | 25 | 33 | 148 |
+| last60d | 2026-11-02 | 5 | 174 | 195 | 44 | 83 | 512 |
+| 90d | 2026-10-03 | 9 | 301 | 257 | 70 | 103 | 852 |
+| last180d | 2026-07-05 | 12 | 684 | 373 | 124 | 132 | 2037 |
+| 360d | 2026-01-06 | 16 | 1379 | 447 | 295 | 170 | 4244 |
+| last720d | 2025-01-11 | 24 | 2494 | 476 | 815 | 244 | 8487 |
 
 ## Improve this data
 
@@ -87,4 +73,4 @@ Install metadata for bitcoin lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:43:10Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:55:41Z._
