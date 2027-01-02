@@ -2,25 +2,25 @@ about:
   description: "Bitcoin Core integration/staging tree"
   license: MIT
   homepage: https://bitcoincore.org/en/download
-  head: bc8779d
+  head: 5efa740
   archived: false
   latestVersion: "v30.6"
   latestRelease: "v30.6"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:54:48Z
+  collectedAt: 2027-01-02T07:25:57Z
 timeline:
   created: 2010-12-19
-  lastCommit: 2026-12-30
+  lastCommit: 2027-01-01
   lastVersion: 2026-12-29
   lastRelease: 2026-12-29
   lastPrerelease: 
 popularity:
-  star: 92604
-  watcher: 4072
-  fork: 39623
+  star: 92610
+  watcher: 4073
+  fork: 39621
   release: 77
   contributor: 1104
-  pullRequest: 26176
+  pullRequest: 26184
   issue: 9379
 language:
   C++: 15406387
@@ -42,63 +42,63 @@ language:
 totalBytes: 24315892
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 3
-    mergedPR: 49
-    openPR: 83
-    closedIssue: 25
-    openIssue: 33
-    commit: 148
+    mergedPR: 47
+    openPR: 82
+    closedIssue: 22
+    openIssue: 32
+    commit: 150
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 5
-    mergedPR: 174
-    openPR: 195
+    mergedPR: 169
+    openPR: 194
     closedIssue: 44
     openIssue: 83
-    commit: 512
+    commit: 514
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 9
     mergedPR: 301
-    openPR: 257
+    openPR: 259
     closedIssue: 70
     openIssue: 103
-    commit: 852
+    commit: 854
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 12
-    mergedPR: 684
-    openPR: 373
+    mergedPR: 678
+    openPR: 374
     closedIssue: 124
     openIssue: 132
-    commit: 2037
+    commit: 2039
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 16
-    mergedPR: 1379
-    openPR: 447
-    closedIssue: 295
+    mergedPR: 1373
+    openPR: 450
+    closedIssue: 293
     openIssue: 170
-    commit: 4244
+    commit: 4246
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 24
     mergedPR: 2494
-    openPR: 476
-    closedIssue: 815
+    openPR: 479
+    closedIssue: 814
     openIssue: 244
-    commit: 8487
+    commit: 8489
 total:
   release: 77
-  mergedPR: 17441
-  openPR: 508
+  mergedPR: 17442
+  openPR: 511
   closedIssue: 8967
   openIssue: 412
-  commit: 52128
+  commit: 52130
 ---
 path: /home/runner/.x-repo/github.com/bitcoin/bitcoin
-collectedAt: 2027-01-01T07:55:22Z
+collectedAt: 2027-01-02T07:26:35Z
 loc:
   TypeScript:
     code: 286631
