@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v30.6` (2026-12-29)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2027-01-01
 
 ## Popularity
 
-- **Stars**: 92,604 · **Forks**: 39,623 · **Open issues**: 9,379 · **Contributors**: 1,104
+- **Stars**: 92,610 · **Forks**: 39,621 · **Open issues**: 9,379 · **Contributors**: 1,104
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 17441 · **Open PRs**: 508 · **Closed issues**: 8967 · **Open issues**: 412 · **Commits**: 52128
+- **Releases**: 77 · **Merged PRs**: 17442 · **Open PRs**: 511 · **Closed issues**: 8967 · **Open issues**: 412 · **Commits**: 52130
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 49 | 83 | 25 | 33 | 148 |
-| last60d | 2026-11-02 | 5 | 174 | 195 | 44 | 83 | 512 |
-| 90d | 2026-10-03 | 9 | 301 | 257 | 70 | 103 | 852 |
-| last180d | 2026-07-05 | 12 | 684 | 373 | 124 | 132 | 2037 |
-| 360d | 2026-01-06 | 16 | 1379 | 447 | 295 | 170 | 4244 |
-| last720d | 2025-01-11 | 24 | 2494 | 476 | 815 | 244 | 8487 |
+| 30d | 2026-12-03 | 3 | 47 | 82 | 22 | 32 | 150 |
+| last60d | 2026-11-03 | 5 | 169 | 194 | 44 | 83 | 514 |
+| 90d | 2026-10-04 | 9 | 301 | 259 | 70 | 103 | 854 |
+| last180d | 2026-07-06 | 12 | 678 | 374 | 124 | 132 | 2039 |
+| 360d | 2026-01-07 | 16 | 1373 | 450 | 293 | 170 | 4246 |
+| last720d | 2025-01-12 | 24 | 2494 | 479 | 814 | 244 | 8489 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for bitcoin lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:55:41Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:26:54Z._
